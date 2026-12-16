@@ -1,0 +1,28 @@
+Time from the launch command to "Application startup complete", and duration of the first request
+after it (the recipe's English WAV request).
+
+Start                             vLLM-Omni          Ready   First request
+Run 1, first start after install  v0.35.0rc1         88 s    4.91 s
+Run 2                             v0.35.0rc1         54 s    4.43 s
+Run 3                             main at 53c3c40b   54 s    4.58 s
+Empty model cache                 v0.35.0rc1         56 s    4.78 s
+Run 4                             v0.35.0rc1         56 s    not recorded
+Run 5                             v0.35.0rc1         71 s    not recorded
+Run 6, Homebrew blocked           v0.35.0rc1         54 s    4.66 s
+
+Empty model cache
+  The recipe's install commands were run in an empty directory (exit code 0). The server was then
+  started with an empty Hugging Face cache. It fetched 13 files (2.50 GB) from a mirror on the same Mac
+  that served a copy of the checkpoint, not from Hugging Face. The first attempt failed because the
+  mirror does not support Hugging Face's Xet protocol; this start used HF_HUB_DISABLE_XET=1.
+  The recipe's three requests returned the same bytes as in run 1 (SHA-256):
+    english.wav  9d4f21a5ac0381899b4a05a2ed0b6d8299310d125e0f723aa9c7d067969eb6f3
+    chinese.wav  664cdc505df0d646a03016557301611010b57bb684742360bd3433cd70e3c90c
+    english.pcm  f9a34c3391258a4da8021d754a8a7a9bb7cffac91c47eb824134e82335d5fb01
+
+Run 6, Homebrew blocked
+  macOS sandbox-exec, with the profile scripts/no-homebrew.sb, denied access to /opt/homebrew, except for
+  Python 3.12 and its Homebrew dependencies (ca-certificates, mpdecimal, openssl, readline, sqlite, xz),
+  so FFmpeg was not available.
+  Only the server start and the requests were repeated, not the installation. The recipe's three requests
+  returned the same bytes as in run 1 (hashes in run6-v0.35.0rc1-without-homebrew.json).

@@ -1,0 +1,13 @@
+Four short requests, sent one by one and then all at once (output of the test script).
+
+run1, v0.35.0rc1 (the clips in audio/concurrent)
+one by one: 10.89 s for 16.32 s of audio
+round 1: 4.78 s for 16.00 s of audio; all HTTP 200: True; truncated: none; same bytes as one by one: none
+round 2: 4.76 s for 16.00 s of audio; all HTTP 200: True; truncated: none; same bytes as one by one: none
+round 3: 4.79 s for 15.76 s of audio; all HTTP 200: True; truncated: none; same bytes as one by one: none
+
+run5, v0.35.0rc1
+one by one: 11.40 s for 16.32 s of audio
+round 1: 4.97 s for 16.00 s of audio; all HTTP 200: True; truncated: none; same bytes as one by one: none
+round 2: 4.98 s for 16.00 s of audio; all HTTP 200: True; truncated: none; same bytes as one by one: none
+round 3: 4.93 s for 15.36 s of audio; all HTTP 200: True; truncated: none; same bytes as one by one: none

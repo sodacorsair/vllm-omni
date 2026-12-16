@@ -1,0 +1,194 @@
+[
+ {
+  "case": "en_short",
+  "round": 0,
+  "status": 200,
+  "audio_s": 5.52,
+  "e2e_s": 3.7953,
+  "audio_rtf": 0.6876,
+  "audio_ttfp_s": 0.1191,
+  "audio_underrun_s": 1.2606,
+  "underrun_events": 2,
+  "audio_continuity_ok": false,
+  "earliest_gap_free_start_s": 1.3797,
+  "chunks": [
+   [
+    0.1191,
+    3840
+   ],
+   [
+    1.4597,
+    96000
+   ],
+   [
+    2.8083,
+    96000
+   ],
+   [
+    3.7953,
+    69120
+   ]
+  ],
+  "pcm_sha256": "f9a34c3391258a4da8021d754a8a7a9bb7cffac91c47eb824134e82335d5fb01"
+ },
+ {
+  "case": "zh_short",
+  "round": 0,
+  "status": 200,
+  "audio_s": 5.12,
+  "e2e_s": 3.4838,
+  "audio_rtf": 0.6804,
+  "audio_ttfp_s": 0.1182,
+  "audio_underrun_s": 1.1937,
+  "underrun_events": 2,
+  "audio_continuity_ok": false,
+  "earliest_gap_free_start_s": 1.3119,
+  "chunks": [
+   [
+    0.1182,
+    3840
+   ],
+   [
+    1.3919,
+    96000
+   ],
+   [
+    2.7255,
+    96000
+   ],
+   [
+    3.4838,
+    49920
+   ]
+  ],
+  "pcm_sha256": "c93e1af1a1fca5ac60b1bfc67f3ea2f1f3cfcd78a69473d3560edeca2377bf57"
+ },
+ {
+  "case": "en_long",
+  "round": 0,
+  "status": 200,
+  "audio_s": 21.28,
+  "e2e_s": 14.3602,
+  "audio_rtf": 0.6748,
+  "audio_ttfp_s": 0.13,
+  "audio_underrun_s": 1.2257,
+  "underrun_events": 2,
+  "audio_continuity_ok": false,
+  "earliest_gap_free_start_s": 1.3558,
+  "chunks": [
+   [
+    0.13,
+    3840
+   ],
+   [
+    1.4358,
+    96000
+   ],
+   [
+    2.8028,
+    96000
+   ],
+   [
+    4.1156,
+    96000
+   ],
+   [
+    5.5003,
+    96000
+   ],
+   [
+    6.8156,
+    96000
+   ],
+   [
+    8.1779,
+    96000
+   ],
+   [
+    9.5061,
+    96000
+   ],
+   [
+    10.837,
+    96000
+   ],
+   [
+    12.1598,
+    96000
+   ],
+   [
+    13.5072,
+    96000
+   ],
+   [
+    14.3602,
+    57600
+   ]
+  ],
+  "pcm_sha256": "3b2dfd3f40bb3b3b66c3c14ab7a0745d80479a244fc42acb7c280b1669ddd55d"
+ },
+ {
+  "case": "zh_long",
+  "round": 0,
+  "status": 200,
+  "audio_s": 20.88,
+  "e2e_s": 13.8767,
+  "audio_rtf": 0.6646,
+  "audio_ttfp_s": 0.1214,
+  "audio_underrun_s": 1.1909,
+  "underrun_events": 2,
+  "audio_continuity_ok": false,
+  "earliest_gap_free_start_s": 1.3123,
+  "chunks": [
+   [
+    0.1214,
+    3840
+   ],
+   [
+    1.3923,
+    96000
+   ],
+   [
+    2.7192,
+    96000
+   ],
+   [
+    4.0588,
+    96000
+   ],
+   [
+    5.3154,
+    96000
+   ],
+   [
+    6.6431,
+    96000
+   ],
+   [
+    7.9985,
+    96000
+   ],
+   [
+    9.3279,
+    96000
+   ],
+   [
+    10.6248,
+    96000
+   ],
+   [
+    11.9214,
+    96000
+   ],
+   [
+    13.2278,
+    96000
+   ],
+   [
+    13.8767,
+    38400
+   ]
+  ],
+  "pcm_sha256": "7aec4f36ee120b9ff223b219979119f44d51df12640ee0656772f32855ed5914"
+ }
+]

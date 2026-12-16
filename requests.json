@@ -1,0 +1,286 @@
+{
+ "model": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+ "revision": "85e237c12c027371202489a0ec509ded67b5e4b5",
+ "endpoint": "/v1/audio/speech",
+ "clips": [
+  {
+   "file": "audio/english.wav",
+   "seconds": 5.52,
+   "request": {
+    "input": "Hello, this is Qwen3-TTS running on an Apple M4.",
+    "voice": "ryan",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/chinese.wav",
+   "seconds": 5.12,
+   "request": {
+    "input": "你好，这是在苹果 M4 上运行的语音合成测试。",
+    "voice": "vivian",
+    "language": "Chinese",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/english-long.wav",
+   "seconds": 21.28,
+   "request": {
+    "input": "The old lighthouse keeper climbed the stairs every evening, counting each step as he went. When he reached the top, he lit the lamp and watched the ships pass slowly in the dark. Nobody had asked him to stay, but he could not imagine the coast without that small, steady light. The last word of this test is sunflower.",
+    "voice": "ryan",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/chinese-long.wav",
+   "seconds": 20.88,
+   "request": {
+    "input": "清晨的公园里很安静，只有几只小鸟在树上唱歌。老人慢慢地打着太极拳，孩子们追着风筝跑过草地。卖豆浆的小店刚刚开门，热气从窗口飘出来。这段测试的最后一个词是向日葵。",
+    "voice": "vivian",
+    "language": "Chinese",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/english-stream.wav",
+   "seconds": 5.52,
+   "request": {
+    "input": "Hello, this is Qwen3-TTS running on an Apple M4.",
+    "voice": "ryan",
+    "language": "English",
+    "response_format": "pcm",
+    "stream": true,
+    "stream_format": "audio"
+   }
+  },
+  {
+   "file": "audio/chinese-stream.wav",
+   "seconds": 5.12,
+   "request": {
+    "input": "你好，这是在苹果 M4 上运行的语音合成测试。",
+    "voice": "vivian",
+    "language": "Chinese",
+    "response_format": "pcm",
+    "stream": true,
+    "stream_format": "audio"
+   }
+  },
+  {
+   "file": "audio/english-long-stream.wav",
+   "seconds": 21.28,
+   "request": {
+    "input": "The old lighthouse keeper climbed the stairs every evening, counting each step as he went. When he reached the top, he lit the lamp and watched the ships pass slowly in the dark. Nobody had asked him to stay, but he could not imagine the coast without that small, steady light. The last word of this test is sunflower.",
+    "voice": "ryan",
+    "language": "English",
+    "response_format": "pcm",
+    "stream": true,
+    "stream_format": "audio"
+   }
+  },
+  {
+   "file": "audio/chinese-long-stream.wav",
+   "seconds": 20.88,
+   "request": {
+    "input": "清晨的公园里很安静，只有几只小鸟在树上唱歌。老人慢慢地打着太极拳，孩子们追着风筝跑过草地。卖豆浆的小店刚刚开门，热气从窗口飘出来。这段测试的最后一个词是向日葵。",
+    "voice": "vivian",
+    "language": "Chinese",
+    "response_format": "pcm",
+    "stream": true,
+    "stream_format": "audio"
+   }
+  },
+  {
+   "file": "audio/vivian-M4.wav",
+   "seconds": 4.64,
+   "request": {
+    "input": "Hello, this is Qwen3-TTS running on an Apple M4.",
+    "voice": "vivian",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/vivian-M-four.wav",
+   "seconds": 5.12,
+   "request": {
+    "input": "Hello, this is Qwen3-TTS running on an Apple M four.",
+    "voice": "vivian",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/vivian-numbers-as-words.wav",
+   "seconds": 5.12,
+   "request": {
+    "input": "Hello, this is Qwen three TTS running on an Apple M four.",
+    "voice": "vivian",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/vivian-4-apples.wav",
+   "seconds": 4.08,
+   "request": {
+    "input": "I bought 4 apples and 3 pears.",
+    "voice": "vivian",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/vivian-four-apples.wav",
+   "seconds": 3.76,
+   "request": {
+    "input": "I bought four apples and three pears.",
+    "voice": "vivian",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/ryan-4-apples.wav",
+   "seconds": 4.4,
+   "request": {
+    "input": "I bought 4 apples and 3 pears.",
+    "voice": "ryan",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/ryan-instructions.wav",
+   "seconds": 6.0,
+   "request": {
+    "input": "Hello, this is Qwen3-TTS running on an Apple M4.",
+    "instructions": "Speak with great enthusiasm",
+    "voice": "ryan",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/concurrent/round1-train.wav",
+   "seconds": 4.64,
+   "request": {
+    "input": "The train to the coast leaves at seven in the morning.",
+    "voice": "ryan",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/concurrent/round1-plants.wav",
+   "seconds": 4.4,
+   "request": {
+    "input": "Please remember to water the plants on the balcony.",
+    "voice": "ryan",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/concurrent/round1-hotpot.wav",
+   "seconds": 3.04,
+   "request": {
+    "input": "今天晚上我们去吃火锅，好不好？",
+    "voice": "vivian",
+    "language": "Chinese",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/concurrent/round1-window.wav",
+   "seconds": 3.92,
+   "request": {
+    "input": "请把窗户关上，外面开始下雨了。",
+    "voice": "vivian",
+    "language": "Chinese",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/concurrent/round2-train.wav",
+   "seconds": 4.64,
+   "request": {
+    "input": "The train to the coast leaves at seven in the morning.",
+    "voice": "ryan",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/concurrent/round2-plants.wav",
+   "seconds": 4.4,
+   "request": {
+    "input": "Please remember to water the plants on the balcony.",
+    "voice": "ryan",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/concurrent/round2-hotpot.wav",
+   "seconds": 3.04,
+   "request": {
+    "input": "今天晚上我们去吃火锅，好不好？",
+    "voice": "vivian",
+    "language": "Chinese",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/concurrent/round2-window.wav",
+   "seconds": 3.92,
+   "request": {
+    "input": "请把窗户关上，外面开始下雨了。",
+    "voice": "vivian",
+    "language": "Chinese",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/concurrent/round3-train.wav",
+   "seconds": 4.16,
+   "request": {
+    "input": "The train to the coast leaves at seven in the morning.",
+    "voice": "ryan",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/concurrent/round3-plants.wav",
+   "seconds": 4.64,
+   "request": {
+    "input": "Please remember to water the plants on the balcony.",
+    "voice": "ryan",
+    "language": "English",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/concurrent/round3-hotpot.wav",
+   "seconds": 3.04,
+   "request": {
+    "input": "今天晚上我们去吃火锅，好不好？",
+    "voice": "vivian",
+    "language": "Chinese",
+    "response_format": "wav"
+   }
+  },
+  {
+   "file": "audio/concurrent/round3-window.wav",
+   "seconds": 3.92,
+   "request": {
+    "input": "请把窗户关上，外面开始下雨了。",
+    "voice": "vivian",
+    "language": "Chinese",
+    "response_format": "wav"
+   }
+  }
+ ]
+}

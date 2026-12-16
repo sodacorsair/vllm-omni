@@ -1,0 +1,138 @@
+[
+ {
+  "file": "english.wav",
+  "status": 200,
+  "request_s": 4.66,
+  "audio_s": 5.52,
+  "sha256": "9d4f21a5ac0381899b4a05a2ed0b6d8299310d125e0f723aa9c7d067969eb6f3",
+  "same_samples_as": "audio/english.wav",
+  "request": {
+   "input": "Hello, this is Qwen3-TTS running on an Apple M4.",
+   "voice": "ryan",
+   "language": "English",
+   "response_format": "wav"
+  }
+ },
+ {
+  "file": "chinese.wav",
+  "status": 200,
+  "request_s": 3.52,
+  "audio_s": 5.12,
+  "sha256": "664cdc505df0d646a03016557301611010b57bb684742360bd3433cd70e3c90c",
+  "same_samples_as": "audio/chinese.wav",
+  "request": {
+   "input": "你好，这是在苹果 M4 上运行的语音合成测试。",
+   "voice": "vivian",
+   "language": "Chinese",
+   "response_format": "wav"
+  }
+ },
+ {
+  "file": "english.pcm",
+  "status": 200,
+  "request_s": 3.74,
+  "audio_s": 5.52,
+  "sha256": "f9a34c3391258a4da8021d754a8a7a9bb7cffac91c47eb824134e82335d5fb01",
+  "same_samples_as": "audio/english-stream.wav",
+  "request": {
+   "input": "Hello, this is Qwen3-TTS running on an Apple M4.",
+   "voice": "ryan",
+   "language": "English",
+   "response_format": "pcm",
+   "stream": true,
+   "stream_format": "audio"
+  }
+ },
+ {
+  "file": "vivian-M4.wav",
+  "status": 200,
+  "request_s": 3.15,
+  "audio_s": 4.64,
+  "sha256": "4be4f8ab7a4d66d4e6dbac49439334f2f208cfc9853fe0760ca6f1844d295334",
+  "request": {
+   "input": "Hello, this is Qwen3-TTS running on an Apple M4.",
+   "voice": "vivian",
+   "language": "English",
+   "response_format": "wav"
+  }
+ },
+ {
+  "file": "vivian-M-four.wav",
+  "status": 200,
+  "request_s": 3.57,
+  "audio_s": 5.12,
+  "sha256": "cd8ed6693d7fae18731d3cb3519b5d75bba6f9bb2b3a12e60d5fd83998276a65",
+  "request": {
+   "input": "Hello, this is Qwen3-TTS running on an Apple M four.",
+   "voice": "vivian",
+   "language": "English",
+   "response_format": "wav"
+  }
+ },
+ {
+  "file": "vivian-numbers-as-words.wav",
+  "status": 200,
+  "request_s": 3.58,
+  "audio_s": 5.12,
+  "sha256": "8f7215ba0a9b9da5c8c1614922adde81de002f816352eca824171522d42562b6",
+  "request": {
+   "input": "Hello, this is Qwen three TTS running on an Apple M four.",
+   "voice": "vivian",
+   "language": "English",
+   "response_format": "wav"
+  }
+ },
+ {
+  "file": "vivian-4-apples.wav",
+  "status": 200,
+  "request_s": 2.73,
+  "audio_s": 4.08,
+  "sha256": "5383a973274c380b5057ef4baa2d46a4acdfe8c81299ddef35ab5cddda37871c",
+  "request": {
+   "input": "I bought 4 apples and 3 pears.",
+   "voice": "vivian",
+   "language": "English",
+   "response_format": "wav"
+  }
+ },
+ {
+  "file": "vivian-four-apples.wav",
+  "status": 200,
+  "request_s": 2.63,
+  "audio_s": 3.76,
+  "sha256": "51261ae772306a4da498f25ab9671b615feacc49890cd6fbd114ee8a653c2f34",
+  "request": {
+   "input": "I bought four apples and three pears.",
+   "voice": "vivian",
+   "language": "English",
+   "response_format": "wav"
+  }
+ },
+ {
+  "file": "ryan-4-apples.wav",
+  "status": 200,
+  "request_s": 3.26,
+  "audio_s": 4.4,
+  "sha256": "3c9fb82d050a292ef9710eeac75e8ddd1b7e4a807c500d442f334232f5ddc6a6",
+  "request": {
+   "input": "I bought 4 apples and 3 pears.",
+   "voice": "ryan",
+   "language": "English",
+   "response_format": "wav"
+  }
+ },
+ {
+  "file": "ryan-instructions.wav",
+  "status": 200,
+  "request_s": 4.58,
+  "audio_s": 6.0,
+  "sha256": "cf6df3112c966f178c2c0a66df4d4e46ad8ca0a00cfa1fea4907a1705905bc88",
+  "request": {
+   "input": "Hello, this is Qwen3-TTS running on an Apple M4.",
+   "instructions": "Speak with great enthusiasm",
+   "voice": "ryan",
+   "language": "English",
+   "response_format": "wav"
+  }
+ }
+]

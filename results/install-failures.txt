@@ -1,0 +1,37 @@
+The two problems that the recipe's Install section warns about, reproduced on 2026-12-16.
+
+1. Without requirements-torch.txt
+   The recipe's other install commands were run in a new environment, which left PyTorch 2.14.0 in place.
+   The recipe's launch command, on port 8092, ended with exit code 1:
+
+(StageEngineCoreProc_stage0_replica0 pid=8633) ERROR 12-16 13:45:47 [stage_engine_core_proc.py:484] RuntimeError: The MPS extension was built against PyTorch 2.16.0.dev20261130, but 2.14.0 is installed. Reinstall a matching wheel, or set VLLM_METAL_BUILD_FROM_SOURCE=1 to rebuild it.
+
+2. With the vLLM-Omni commit that the `omni` extra of vLLM-Metal 0.35.0 pins
+   Package metadata: Requires-Dist: vllm-omni @ git+https://github.com/vllm-project/vllm-omni@709dc427ef59b9a1a1e0b092efd0236d3f70f723 ; extra == "omni"
+   That commit is the tag v0.34.0rc1. The extra itself was not installed. Instead, the vLLM-Omni checkout from
+   case 1 was switched to this commit. The same launch command ended with exit code 1:
+
+Traceback (most recent call last):
+  File ".../bin/vllm", line 10, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File ".../site-packages/vllm/entrypoints/cli/main.py", line 40, in main
+    if maybe_run_omni():
+       ^^^^^^^^^^^^^^^^
+  File ".../site-packages/vllm/entrypoints/cli/main.py", line 31, in maybe_run_omni
+    from vllm_omni.entrypoints.cli.main import main as omni_main
+  File ".../vllm-omni/vllm_omni/entrypoints/cli/__init__.py", line 15, in <module>
+    from .serve import OmniServeCommand
+  File ".../vllm-omni/vllm_omni/entrypoints/cli/serve.py", line 37, in <module>
+    from vllm_omni.entrypoints.openai.api_server import (
+  File ".../vllm-omni/vllm_omni/entrypoints/openai/__init__.py", line 12, in <module>
+    from vllm_omni.entrypoints.openai.api_server import (
+  File ".../vllm-omni/vllm_omni/entrypoints/openai/api_server.py", line 112, in <module>
+    from vllm_omni.entrypoints.openai import app_state as openai_app_state
+  File ".../vllm-omni/vllm_omni/entrypoints/openai/app_state.py", line 15, in <module>
+    from vllm_omni.entrypoints.openai.batch_serving import OmniOpenAIServingChatBatch
+  File ".../vllm-omni/vllm_omni/entrypoints/openai/batch_serving.py", line 20, in <module>
+    from vllm_omni.entrypoints.openai.serving_chat import OmniOpenAIServingChat
+  File ".../vllm-omni/vllm_omni/entrypoints/openai/serving_chat.py", line 100, in <module>
+    from vllm.entrypoints.serve.engine.typing import ChatLikeRequest
+ModuleNotFoundError: No module named 'vllm.entrypoints.serve.engine.typing'

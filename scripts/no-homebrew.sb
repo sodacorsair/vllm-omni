@@ -1,0 +1,5 @@
+(version 1)
+(allow default)
+(deny file-read* (subpath "/opt/homebrew"))
+(allow file-read-metadata (literal "/opt/homebrew") (literal "/opt/homebrew/Cellar") (literal "/opt/homebrew/opt") (literal "/opt/homebrew/etc"))
+(allow file-read* (subpath "/opt/homebrew/Cellar/python@3.12") (subpath "/opt/homebrew/Cellar/openssl@3") (subpath "/opt/homebrew/Cellar/mpdecimal") (subpath "/opt/homebrew/Cellar/sqlite") (subpath "/opt/homebrew/Cellar/xz") (subpath "/opt/homebrew/Cellar/readline") (subpath "/opt/homebrew/Cellar/ca-certificates") (subpath "/opt/homebrew/opt/python@3.12") (subpath "/opt/homebrew/opt/openssl@3") (subpath "/opt/homebrew/opt/mpdecimal") (subpath "/opt/homebrew/opt/sqlite") (subpath "/opt/homebrew/opt/xz") (subpath "/opt/homebrew/opt/readline") (subpath "/opt/homebrew/opt/ca-certificates") (subpath "/opt/homebrew/etc/python@3.12") (subpath "/opt/homebrew/etc/openssl@3") (subpath "/opt/homebrew/etc/mpdecimal") (subpath "/opt/homebrew/etc/sqlite") (subpath "/opt/homebrew/etc/xz") (subpath "/opt/homebrew/etc/readline") (subpath "/opt/homebrew/etc/ca-certificates"))

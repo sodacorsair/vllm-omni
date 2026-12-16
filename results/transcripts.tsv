@@ -1,0 +1,23 @@
+english.wav	en	Hello, this is Quinn3TT's running on an Apple M4.
+chinese.wav	zh	您好这是在苹果M4上运行的语音合成测试
+english-long.wav	en	The old lighthouse keeper climbed the stairs every evening, counting each step as he went. When he reached the top, he lit the lamp and watched the ships pass slowly in the dark. Nobody had asked him to stay, but he could not imagine the coast without that small, steady light. The last word of this test is sunflower.
+chinese-long.wav	zh	清晨的公园里很安静只有几只小鸟在树上唱歌老人慢慢地打着太极拳孩子们追着风筝跑过草地卖豆浆的小店刚刚开门热气从窗口飘出来这段测试的最后一个词是向日葵
+vivian-M4.wav	en	Hello, this is Quaint TTS running on an Apple MSU.
+vivian-M-four.wav	en	Hello, this is Quen TTS running on an Apple M4.
+vivian-numbers-as-words.wav	en	Hello, this is Quan3TTS running on an Apple M4.
+vivian-4-apples.wav	en	I bought Sir apples and striped hairs.
+vivian-four-apples.wav	en	I bought four apples and three pears.
+ryan-4-apples.wav	en	I bought four apples and three pears.
+ryan-instructions.wav	en	Hello, this is Quen 3 TTS running on an Apple M4.
+concurrent/round1-train.wav	en	The train to the coast leaves at seven in the morning.
+concurrent/round1-plants.wav	en	Please remember to water the plants on the balcony.
+concurrent/round1-hotpot.wav	zh	今天晚上我们去吃火锅好不好
+concurrent/round1-window.wav	zh	请把窗户关上外面开始下雨了
+concurrent/round2-train.wav	en	The train to the coast leaves at seven in the morning.
+concurrent/round2-plants.wav	en	Please remember to water the plants on the balcony.
+concurrent/round2-hotpot.wav	zh	今天晚上我们去吃火锅好不好
+concurrent/round2-window.wav	zh	请把窗户关上外面开始下雨了
+concurrent/round3-train.wav	en	The train to the coast leaves at seven in the morning.
+concurrent/round3-plants.wav	en	Please remember to water the plants on the balcony.
+concurrent/round3-hotpot.wav	zh	今天晚上我们去吃火锅好不好
+concurrent/round3-window.wav	zh	请把窗户关上外面开始下雨了
